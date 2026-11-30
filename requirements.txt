@@ -4,6 +4,7 @@ charset-normalizer==3.4.7
 Django==6.0.5
 djangorestframework==3.17.1
 Faker==40.23.0
+gunicorn==27.0.1
 idna==3.18
 mysqlclient==2.2.8
 pillow==12.2.0
@@ -11,4 +12,4 @@ requests==2.34.2
 sqlparse==0.5.5
 tzdata==2026.2
 urllib3==2.7.0
-gunicorn
+whitenoise==6.12.0
