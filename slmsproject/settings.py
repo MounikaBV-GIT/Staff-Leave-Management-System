@@ -29,7 +29,14 @@ SECRET_KEY = os.environ.get(
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    'localhost',
+    '127.0.0.1',
+    'staff-leave-management-system-xmjf.onrender.com',
+]
+CSRF_TRUSTED_ORIGINS = [
+    'https://staff-leave-management-system-xmjf.onrender.com',
+]
 
 
 # Application definition
