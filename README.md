@@ -1,5 +1,10 @@
 # Staff Leave Management System (SLMS)
 
+## 🌐 Live Demo
+
+[Click here to view the Staff Leave Management System] 
+https://staff-leave-management-system-xmjf.onrender.com
+
 A web-based **Staff Leave Management System** built using Python and Django to simplify employee leave applications and administrative leave management. The application allows staff members to apply for leave and track their leave status, while administrators can manage staff members and review leave requests through a centralized interface.
 
 ## 📌 Project Overview
